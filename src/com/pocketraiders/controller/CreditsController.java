@@ -29,7 +29,7 @@ public class CreditsController {
         bytebugSprite.setOnMouseClicked(this::showPassword);
         githubLink.setOnAction(e -> {
             try {
-                Desktop.getDesktop().browse(new URI("https://github.com/highoncodeine/Pocket-Raiders"));
+                Desktop.getDesktop().browse(new URI("https://github.com/haaaadjj/Pocket-Raiders"));
             } catch (Exception ex) {
                 ex.printStackTrace();
             }
